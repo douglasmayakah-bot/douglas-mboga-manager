@@ -1,19 +1,8 @@
-MBOGA FIRM MANAGER — UPDATED SIMPLE VERSION
+SENSI - INSTALLABLE FARM MANAGEMENT APP
 
-CONTENTS
-- index.html: the complete app. All styling and JavaScript are inside this one file.
-- README.txt: these instructions.
+Upload all files and the icons folder to the ROOT of your GitHub repository, replacing the old index.html.
+Required files: index.html, manifest.webmanifest, service-worker.js, icons/icon-192.png, icons/icon-512.png.
 
-TESTING
-1. Extract this ZIP fully.
-2. Open the extracted folder.
-3. Open index.html in Google Chrome or Microsoft Edge.
-4. On first use, enter a username and password, then tap CREATE ADMIN ACCOUNT.
-5. On SALES, enter quantity sold and price per unit. Total amount received is calculated automatically.
-6. On EXPENSES, select the expense type, enter quantity and cost per unit. Total expense is calculated automatically.
-7. The dashboard combines all expenses and deducts them from sales to calculate net profit.
+After GitHub Pages publishes over HTTPS, open the site in Chrome. On Android use Chrome menu > Install app (or Add to Home screen). On Windows use Chrome/Edge menu > Install Sensi.
 
-IMPORTANT
-- This version saves data in the browser on the device where it is used.
-- Phone and laptop records do not synchronise with each other.
-- Keep your login details safe. Clearing browser data may remove saved records and login.
+This is an installable Progressive Web App (PWA), not an APK. Open it online once so the app can cache for offline use. Records remain stored locally in each browser/device and are not automatically synchronized.

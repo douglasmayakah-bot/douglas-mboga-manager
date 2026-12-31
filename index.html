@@ -4,7 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#176b3a">
-<title>Mboga Firm Manager</title>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sensi">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<title>Sensi</title>
 <style>
 :root{--green:#176b3a;--dark:#173322;--muted:#68796d;--bg:#f3f7f3;--line:#dfe9e1}
 *{box-sizing:border-box}
@@ -50,7 +55,7 @@ footer{text-align:center;color:#829087;font-size:12px;padding:30px 10px}
 <section id="loginScreen" class="login-screen">
   <form id="loginForm" class="login-card">
     <div class="logo">🥬</div>
-    <h1>MBOGA FIRM MANAGER</h1>
+    <h1>SENSI</h1>
     <p class="tagline">Simple records. Clear profit.</p>
     <div id="firstUseHint" class="hint hidden">First use: create your administrator username and password.</div>
     <label for="username">USERNAME</label>
@@ -64,7 +69,7 @@ footer{text-align:center;color:#829087;font-size:12px;padding:30px 10px}
 
 <div id="appScreen" class="hidden">
   <header>
-    <div><strong>🥬 MBOGA FIRM MANAGER</strong><small id="todayText"></small></div>
+    <div><strong>🥬 SENSI</strong><small id="todayText"></small></div>
     <button id="logoutButton" class="logout" type="button">LOG OUT</button>
   </header>
   <nav>
@@ -252,6 +257,15 @@ document.addEventListener('click',function(event){
 });
 showLogin();
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./service-worker.js').catch(function (error) {
+      console.log('Offline support could not be enabled:', error);
+    });
+  });
+}
 </script>
 </body>
 </html>
